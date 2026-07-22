@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Agenda Medica</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/tabulator/5.5.2/css/tabulator.min.css">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<div class="topo">
+    <h1>Agenda Medica</h1>
+    <div class="usuario-info">
+        <span>{{ username }}</span>
+        <a href="{{ url_for('logout') }}">Sair</a>
+    </div>
+</div>
+
+<div class="busca">
+    <input type="text" id="campo-busca" placeholder="Buscar por paciente, CPF ou medico">
+    <button id="botao-buscar">Buscar</button>
+    <button id="botao-limpar">Limpar</button>
+</div>
+
+<div id="mensagem" class="mensagem"></div>
+
+<div id="tabela-agendamentos"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/tabulator/5.5.2/js/tabulator.min.js"></script>
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
